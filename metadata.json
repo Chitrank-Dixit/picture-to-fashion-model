@@ -1,0 +1,5 @@
+{
+  "name": "Veo Fashion Model Video Generator",
+  "description": "Upload a photo and provide a prompt to generate a video using Google's Veo model. Watch your pictures come to life and walk like fashion models on a runway.",
+  "requestFramePermissions": []
+}
